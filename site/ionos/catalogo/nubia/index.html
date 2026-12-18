@@ -3,51 +3,36 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
-<script src="https://laraia.es/js/lara-consent-boot.js?v=20261017"></script>
-<script src="https://laraia.es/js/lara-analytics-config.js?v=20261017"></script>
-<script src="https://laraia.es/js/lara-consent.js?v=20261017"></script>
-<script src="https://laraia.es/js/lara-analytics.js?v=20261017"></script>
-<script src="https://laraia.es/js/analytics/openai-ads.js?v=20261017"></script>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://laraia.es https://www.googletagmanager.com https://bzrcdn.openai.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://connect.facebook.net https://www.clarity.ms https://scripts.clarity.ms https://js.pusher.com https://cdn.jsdelivr.net https://elfsightcdn.com https://*.elfsightcdn.com https://*.elfsight.com 'unsafe-inline'; script-src-elem 'self' https://laraia.es https://www.googletagmanager.com https://bzrcdn.openai.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://connect.facebook.net https://www.clarity.ms https://scripts.clarity.ms https://js.pusher.com https://cdn.jsdelivr.net https://elfsightcdn.com https://*.elfsightcdn.com https://*.elfsight.com 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://laraia.es https://cdnjs.cloudflare.com https://elfsightcdn.com https://*.elfsightcdn.com https://*.elfsight.com; img-src 'self' https://* data:; font-src 'self' https://cdnjs.cloudflare.com data:; connect-src 'self' https://laraia.es https://n8n.laraia.es https://bzr.openai.com https://bzrcdn.openai.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://connect.facebook.net https://www.facebook.com https://www.clarity.ms https://*.clarity.ms https://js.pusher.com ws: wss: https:; frame-src https://www.googletagmanager.com https://googleads.g.doubleclick.net https://www.facebook.com https://connect.facebook.net https://*.elfsight.com; base-uri 'self'; form-action 'self' https://n8n.laraia.es; upgrade-insecure-requests">
-<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+
+<script src="/js/lara-consent-boot.js?v=20261017"></script>
+<script src="/js/lara-analytics-config.js?v=20261017"></script>
+<script src="/js/lara-consent.js?v=20261017"></script>
+<script src="/js/lara-analytics.js?v=20261017"></script>
+<script src="/js/analytics/openai-ads.js?v=20261017"></script>
+<script>(function(){var M=window.matchMedia&&window.matchMedia('(max-width: 768px)').matches;function LF(c,id,cb){var i=0;function nx(){if(i>=c.length)return;var s=c[i++];if(id&&document.getElementById(id))return cb&&cb();try{if(document.querySelector('script[src*="'+String(s).replace(/"/g,'')+'"]'))return cb&&cb();}catch(_){ };var x=document.createElement('script');if(id)x.id=id;x.src=s;x.defer=true;x.onload=function(){cb&&cb();};x.onerror=function(){try{x.remove();}catch(_){ };nx();};document.head.appendChild(x);}nx();}
+function b(){LF(['/lara-auth.js'],'lara-auth-loader',function(){LF(['/laraia-section-map.js'],'laraia-section-map-loader',function(){LF(['/lara-ui-engine.js'],'lara-ui-engine-loader',function(){LF(['/smart-guide.js'],'lara-smart-guide-loader',function(){});});});});}
+if(!M){function bootDesktop(){if('requestIdleCallback'in window){requestIdleCallback(b,{timeout:2500});}else{setTimeout(b,1200);}}if(document.readyState==='complete'){bootDesktop();}else{window.addEventListener('load',bootDesktop,{once:true});}}else{var f=false;function o(){if(f)return;f=true;b();};window.addEventListener('scroll',o,{passive:true,once:true});window.addEventListener('touchstart',o,{passive:true,once:true});window.addEventListener('pointerdown',o,{passive:true,once:true});setTimeout(o,12000);}})();</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://bzrcdn.openai.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://connect.facebook.net https://www.clarity.ms https://scripts.clarity.ms https://js.pusher.com https://cdn.jsdelivr.net https://elfsightcdn.com https://*.elfsightcdn.com https://*.elfsight.com 'unsafe-inline'; script-src-elem 'self' https://www.googletagmanager.com https://bzrcdn.openai.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://connect.facebook.net https://www.clarity.ms https://scripts.clarity.ms https://js.pusher.com https://cdn.jsdelivr.net https://elfsightcdn.com https://*.elfsightcdn.com https://*.elfsight.com 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://elfsightcdn.com https://*.elfsightcdn.com https://*.elfsight.com; img-src 'self' https://* data: https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://www.facebook.com https://connect.facebook.net https://elfsightcdn.com https://*.elfsightcdn.com https://*.elfsight.com; font-src 'self' https://cdnjs.cloudflare.com data: https://elfsightcdn.com https://*.elfsightcdn.com https://*.elfsight.com; connect-src 'self' https://n8n.laraia.es https://bzr.openai.com https://bzrcdn.openai.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://connect.facebook.net https://www.facebook.com https://www.facebook.net https://www.clarity.ms https://*.clarity.ms https://js.pusher.com https://elfsightcdn.com https://*.elfsightcdn.com https://*.elfsight.com ws: wss: https:; frame-src https://www.googletagmanager.com https://googleads.g.doubleclick.net https://www.facebook.com https://connect.facebook.net https://*.elfsight.com; base-uri 'self'; form-action 'self' https://n8n.laraia.es; upgrade-insecure-requests">
+<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin"><meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=(), payment=(), interest-cohort=()">
+<link rel="dns-prefetch" href="//cdnjs.cloudflare.com"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin/>
 <title>NUBIA · Proyecto propio del catálogo LaraIA</title>
 <meta name="description" content="NUBIA es un producto propio de LaraIA: invitaciones de boda digitales con criterio de atelier, espacio para la pareja y los invitados. Ficha del catálogo LaraIA."/>
 <meta name="robots" content="index,follow"/>
 <link rel="canonical" href="https://laraia.es/catalogo/nubia/"/>
 <link rel="alternate" hreflang="es-ES" href="https://laraia.es/catalogo/nubia/"/>
 <link rel="alternate" hreflang="x-default" href="https://laraia.es/catalogo/nubia/"/>
+<link rel="alternate" type="application/rss+xml" title="Blog de LaraIA" href="https://laraia.es/rss.xml"/>
 <link rel="sitemap" type="application/xml" title="Sitemap" href="https://laraia.es/sitemap.xml"/>
-<link rel="icon" href="https://laraia.es/favicon.ico"/>
-<meta name="theme-color" content="#07040f"/>
+<link rel="icon" href="https://laraia.es/favicon.ico"/><link rel="manifest" href="/site.webmanifest"/><meta name="theme-color" content="#07040f"/>
 <meta property="og:title" content="NUBIA · Proyecto propio del catálogo LaraIA"/>
 <meta property="og:description" content="Producto propio de LaraIA para invitaciones de boda digitales. No es un encargo de un tercero ni una ficha de directorio."/>
-<meta property="og:type" content="website"/>
-<meta property="og:locale" content="es_ES"/>
-<meta property="og:site_name" content="LaraIA"/>
+<meta property="og:type" content="website"/><meta property="og:locale" content="es_ES"/><meta property="og:site_name" content="LaraIA"/>
 <meta property="og:url" content="https://laraia.es/catalogo/nubia/"/>
 <meta property="og:image" content="https://nubiainvitaciones.es/assets/og-share.webp"/>
-<link rel="stylesheet" href="https://laraia.es/css/laraia-redesign-shared.css?v=20261009nav"/>
-<link rel="stylesheet" href="https://laraia.es/css/pages/desarrollo-saas.css?v=20261009"/>
-<link rel="stylesheet" href="https://laraia.es/css/lara-compat-ui.css?v=202601"/>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous"/>
-<style>
-.page-catalogo-nubia .page-hero{min-height:auto;padding-top:clamp(108px,14vh,140px);padding-bottom:clamp(48px,7vh,80px);}
-.page-catalogo-nubia .page-hero-inner{grid-template-columns:1fr;max-width:820px;}
-.page-catalogo-nubia .page-hero h1{max-width:none;}
-.crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 22px;font-size:.82rem;color:rgba(255,255,255,.55);}
-.crumb a{color:#c084fc;text-decoration:none;}
-.crumb a:hover{text-decoration:underline;}
-.ficha-kicker{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;padding:5px 14px 5px 8px;border-radius:999px;border:1px solid rgba(124,60,255,.35);background:rgba(89,0,255,.12);color:#c084fc;font-size:.7rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;}
-.ficha-kicker i{color:#7c3cff;}
-.ficha-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
-.ficha-card{padding:22px 24px;border-radius:20px;border:1px solid rgba(255,255,255,.09);background:linear-gradient(155deg,rgba(18,10,40,.97),rgba(12,7,30,.97));}
-.ficha-card h2{font-size:1.15rem;margin:0 0 10px;color:#fff;}
-.ficha-card p,.ficha-card li{color:rgba(255,255,255,.68);font-size:.95rem;line-height:1.6;}
-.ficha-card ul{margin:0;padding-left:1.1em;}
-.ficha-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px;}
-.ficha-note{font-size:.88rem;color:rgba(255,255,255,.5);margin-top:10px;}
-@media(max-width:800px){.ficha-grid{grid-template-columns:1fr;}}
-</style>
+<link rel="stylesheet" href="/css/laraia-redesign-shared.css?v=20261009nav"/><link rel="stylesheet" href="/css/pages/desarrollo-saas.css?v=20261009"/><link rel="preload" as="style" href="/css/lara-compat-ui.css?v=202601" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="/css/lara-compat-ui.css?v=202601"/></noscript>
+<link rel="stylesheet" href="/widgets/laraia-chat-widget.css?v=118" media="(min-width: 769px)"/>
+<link rel="stylesheet" href="/widgets/laraia-chat-widget.css?v=118" media="print" onload="this.media='(max-width: 768px)'"/><noscript><link rel="stylesheet" href="/widgets/laraia-chat-widget.css?v=118"/></noscript>
+<link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous"/></noscript>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,7 +41,30 @@
       "@type": "Organization",
       "@id": "https://laraia.es/#organization",
       "name": "LaraIA",
-      "url": "https://laraia.es/"
+      "url": "https://laraia.es/",
+      "description": "LaraIA desarrolla asistentes de inteligencia artificial, automatizaciones, sitios web orientados a conversión y soluciones SaaS para empresas. Opera desde Sevilla y presta servicios a clientes en España.",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://laraia.es/#logo",
+        "url": "https://laraia.es/image/LaraIA_logo_128.webp",
+        "contentUrl": "https://laraia.es/image/LaraIA_logo_128.webp",
+        "width": 128,
+        "height": 128
+      },
+      "areaServed": {"@type": "Country", "name": "España"},
+      "sameAs": [
+        "https://x.com/lara_ia_agencia",
+        "https://www.instagram.com/laraia_solucionessaas/",
+        "https://www.linkedin.com/company/ia360grados"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://laraia.es/#website",
+      "url": "https://laraia.es/",
+      "name": "LaraIA",
+      "publisher": {"@id": "https://laraia.es/#organization"},
+      "inLanguage": "es"
     },
     {
       "@type": "BreadcrumbList",
@@ -95,136 +103,398 @@
 }
 </script>
 </head>
-<body class="page-desarrollo-saas-redesign page-catalogo-nubia">
-<nav class="lara-nav" id="lara-nav"><div class="lara-nav-capsule"><a href="/" class="lara-nav-logo"><img src="https://laraia.es/image/LaraIA_logo_64.webp?v=127" alt="LaraIA" width="34" height="34"/></a><div class="lara-nav-links"><a href="/">Home</a><a href="/copiloto" class="nav-copiloto">Modo Copiloto</a><details class="lara-nav-services"><summary>Servicios <span aria-hidden="true">⌄</span></summary><div class="lara-nav-services-panel"><a href="/asistente-ia-web">Asistente IA</a><a href="/automatizacion-ia-sevilla">Automatización IA</a><a href="/consultoria-ia-sevilla">Consultoría IA</a><a href="/desarrollo-saas">Desarrollo SaaS</a><a href="/desarrollo-web-inteligente">Desarrollo web</a></div></details><a href="/blog">Blog</a></div><button type="button" class="lara-nav-cta js-assistant-intent" data-intent="Quiero contactar con LaraIA">Contacto</button><button type="button" class="lara-nav-burger" id="laraNavBurger" aria-label="Abrir menú" aria-controls="laraNavMobile" aria-expanded="false">☰</button></div></nav>
+
+<body class="page-desarrollo-saas-redesign page-svc-saas page-catalogo-nubia">
+<span id="inicio"></span>
+<nav class="lara-nav" id="lara-nav"><div class="lara-nav-capsule"><a href="/" class="lara-nav-logo"><img src="/image/LaraIA_logo_64.webp?v=127" alt="LaraIA" width="34" height="34"/></a><div class="lara-nav-links"><a href="/">Home</a><a href="/copiloto" class="nav-copiloto">Modo Copiloto</a><details class="lara-nav-services"><summary>Servicios <span aria-hidden="true">⌄</span></summary><div class="lara-nav-services-panel"><a href="/asistente-ia-web">Asistente IA</a><a href="/automatizacion-ia-sevilla">Automatización IA</a><a href="/consultoria-ia-sevilla">Consultoría IA</a><a href="/desarrollo-saas">Desarrollo SaaS</a><a href="/desarrollo-web-inteligente">Desarrollo web</a></div></details><a href="/blog">Blog</a></div><button type="button" class="lara-nav-cta js-assistant-intent" data-intent="Quiero contactar con LaraIA">Contacto</button><button type="button" class="lara-nav-burger" id="laraNavBurger" aria-label="Abrir menú" aria-controls="laraNavMobile" aria-expanded="false">☰</button></div></nav>
 <div class="lara-nav-mobile-menu" id="laraNavMobile"><button type="button" class="lara-nav-close" id="laraNavClose" aria-label="Cerrar menú">✕</button><a href="/">Home</a><a href="/copiloto">Modo Copiloto</a><a href="/asistente-ia-web">Asistente IA</a><a href="/automatizacion-ia-sevilla">Automatización IA</a><a href="/consultoria-ia-sevilla">Consultoría IA</a><a href="/desarrollo-saas">Desarrollo SaaS</a><a href="/desarrollo-web-inteligente">Desarrollo web</a><a href="/blog">Blog</a><button type="button" class="nav-cta-mobile lbtn-main js-assistant-intent" data-intent="Quiero contactar con LaraIA">Contacto</button></div>
 
 <main id="contenido-principal">
-<section class="page-hero">
-  <div class="page-hero-inner">
-    <div>
-      <nav class="crumb" aria-label="Migas de pan">
-        <a href="/">Inicio</a><span aria-hidden="true">/</span>
-        <a href="/catalogo/">Catálogo</a><span aria-hidden="true">/</span>
-        <span>NUBIA</span>
-      </nav>
-      <p class="ficha-kicker"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Proyecto propio · catálogo LaraIA</p>
-      <h1>NUBIA, el producto de LaraIA para la boda</h1>
-      <p class="page-hero-sub">Esta ficha presenta NUBIA como pieza del catálogo de LaraIA: un producto que diseñamos, publicamos y mantenemos nosotros. No es un encargo de un cliente, ni una web de muestra, ni un enlace de directorio.</p>
-      <div class="page-hero-ctas">
-        <a class="lbtn lbtn-main" href="https://nubiainvitaciones.es">Ver NUBIA en nubiainvitaciones.es <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-        <a class="lbtn lbtn-ghost" href="/catalogo/">Volver al catálogo</a>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="page-hero"><div class="page-hero-glow" aria-hidden="true"></div>
+<div class="page-hero-inner"><div class="sr sr-left saas-hero-copy">
+<div class="page-hero-label page-hero-label--saas"><span class="page-hero-dot"></span><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Proyecto propio · catálogo LaraIA</div>
+<h1>NUBIA, el producto propio<br/><span class="gt">de LaraIA para la boda</span></h1>
+<p class="page-hero-sub">Esta ficha presenta NUBIA como pieza del catálogo: un producto que diseñamos, publicamos y mantenemos nosotros. No es un encargo de un cliente, ni una web de muestra, ni un enlace de directorio.</p>
+<ul class="saas-hero-benefits">
+<li><i class="fa-solid fa-check" aria-hidden="true"></i> Producto propio, no un caso de cliente</li>
+<li><i class="fa-solid fa-check" aria-hidden="true"></i> Hecho en Sevilla, para bodas en España</li>
+<li><i class="fa-solid fa-check" aria-hidden="true"></i> Web, área privada y operación juntas</li>
+<li><i class="fa-solid fa-check" aria-hidden="true"></i> El detalle comercial, en el producto</li>
+</ul>
+<div class="page-hero-ctas"><a class="lbtn lbtn-main" href="https://nubiainvitaciones.es">Ver NUBIA en nubiainvitaciones.es <i class="fa-solid fa-arrow-right"></i></a><a href="/catalogo/" class="lbtn lbtn-ghost">Ver catálogo</a></div>
+</div>
+<div class="page-hero-visual sr sr-right sr-d1"><div class="saas-hero-scene">
+<div class="saas-hero-avatar-wrap">
+<picture><source type="image/avif" srcset="/image/lcp/laraia-avatar-saas-320.avif 320w, /image/lcp/laraia-avatar-saas-480.avif 480w, /image/lcp/laraia-avatar-saas-640.avif 640w, /image/lcp/laraia-avatar-saas-960.avif 960w" sizes="(max-width: 900px) 320px, 460px"><source type="image/webp" srcset="/image/lcp/laraia-avatar-saas-320.webp 320w, /image/lcp/laraia-avatar-saas-480.webp 480w, /image/lcp/laraia-avatar-saas-640.webp 640w, /image/lcp/laraia-avatar-saas-960.webp 960w" sizes="(max-width: 900px) 320px, 460px"><img src="/image/lcp/laraia-avatar-saas-640.webp" alt="LaraIA — NUBIA, producto propio del catálogo" class="saas-hero-avatar" width="480" height="320" loading="eager" decoding="async" fetchpriority="high"></picture>
+</div>
+<span class="saas-hero-link saas-hero-link--1" aria-hidden="true"></span>
+<span class="saas-hero-link saas-hero-link--2" aria-hidden="true"></span>
+<span class="saas-hero-link saas-hero-link--3" aria-hidden="true"></span>
+<div class="saas-hero-float saas-hero-float--1">
+<div class="saas-float-ico"><i class="fa-solid fa-envelope-open-text" aria-hidden="true"></i></div>
+<div class="saas-float-name">Invitación</div>
+<div class="saas-float-bars" aria-hidden="true"><span style="--h:42%"></span><span style="--h:68%"></span><span style="--h:55%"></span><span style="--h:80%"></span></div>
+</div>
+<div class="saas-hero-float saas-hero-float--2">
+<div class="saas-float-ico"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></div>
+<div class="saas-float-name">Confirmaciones</div>
+<div class="saas-float-lines" aria-hidden="true"><span></span><span></span><span></span></div>
+</div>
+<div class="saas-hero-float saas-hero-float--3">
+<div class="saas-float-ico"><i class="fa-solid fa-utensils" aria-hidden="true"></i></div>
+<div class="saas-float-name">Mesas</div>
+<div class="saas-float-tag" aria-hidden="true"><i class="fa-solid fa-heart"></i> Atelier</div>
+</div>
+</div></div></div></section>
 
-<section class="lsec lsec-dark2 sr">
-  <div class="lsec-inner">
-    <div class="lsec-label">En el catálogo</div>
-    <h2 class="lsec-title">Qué lugar ocupa <span class="gt">NUBIA</span></h2>
-    <p class="lsec-sub">LaraIA construye software y webs que atienden, cualifican y venden. NUBIA es la prueba en un sector concreto: la boda. CoachPanel cubre centros deportivos; el asistente web cubre captación en la página del cliente; NUBIA es el producto editorial que la pareja usa de verdad.</p>
-    <div class="ficha-grid">
-      <article class="ficha-card">
-        <h2>Producto propio, no un caso de cliente</h2>
-        <p>La marca, el dominio y la operación son de LaraIA. Por eso esta ficha vive en el catálogo y no en el listado de webs publicadas para terceros (La Pera Pro, Silvestre Bodas y el resto de encargos).</p>
-      </article>
-      <article class="ficha-card">
-        <h2>Atelier y espacio digital, juntos</h2>
-        <p>No es un generador de plantillas sueltas. La pareja elige una colección, escribe la invitación y concentra confirmaciones y mesas en el mismo sitio. Lo que no cabe en catálogo se estudia como Atelier.</p>
-      </article>
-      <article class="ficha-card">
-        <h2>Hecho en Sevilla, para bodas en España</h2>
-        <p>El estudio está en Sevilla. El producto acompaña parejas y profesionales (planners, fincas) sin limitar el servicio a un único municipio. El detalle comercial está en la web del producto, no repetido aquí.</p>
-      </article>
-      <article class="ficha-card">
-        <h2>Mismo oficio que el resto de LaraIA</h2>
-        <p>Web pública, área privada, pagos y automatización. El mismo criterio que aplicamos a un SaaS o a un asistente: menos piezas sueltas, un recorrido que se puede operar.</p>
-      </article>
-    </div>
-  </div>
-</section>
+<section class="lsec lsec-light sr" id="en-el-catalogo"><div class="lsec-inner"><div class="lsec-label">En el catálogo</div><h2 class="lsec-title">Qué lugar ocupa<br/><span class="gt">NUBIA</span></h2><p class="lsec-sub">LaraIA construye software y webs que atienden, cualifican y venden. NUBIA es la prueba en un sector concreto: la boda. CoachPanel cubre centros deportivos; el asistente web cubre captación; NUBIA es el producto editorial que la pareja usa de verdad.</p>
+<div class="saas-types-grid">
+<div class="saas-type-card sr sr-d1"><div class="saas-type-ico"><i class="fa-solid fa-building"></i></div><h3>Producto propio</h3><p>La marca, el dominio y la operación son de LaraIA. Por eso esta ficha vive en el catálogo y no en el listado de webs publicadas para terceros.</p></div>
+<div class="saas-type-card sr sr-d2"><div class="saas-type-ico"><i class="fa-solid fa-pen-nib"></i></div><h3>Atelier y espacio</h3><p>No es un generador de plantillas sueltas. La pareja elige una colección, escribe la invitación y concentra confirmaciones y mesas en el mismo sitio.</p></div>
+<div class="saas-type-card sr sr-d3"><div class="saas-type-ico"><i class="fa-solid fa-heart"></i></div><h3>Para la pareja</h3><p>Una invitación con criterio gráfico de papelería y un sitio donde se ve quién confirma y cómo se sienta cada invitado.</p></div>
+<div class="saas-type-card sr sr-d4"><div class="saas-type-ico"><i class="fa-solid fa-mobile-screen"></i></div><h3>Para el invitado</h3><p>Recibe un enlace: hora, lugar, mapa y confirmación. Vuelve a abrir la invitación el día de la boda.</p></div>
+<div class="saas-type-card sr sr-d5"><div class="saas-type-ico"><i class="fa-solid fa-briefcase"></i></div><h3>Para el profesional</h3><p>Portal con la marca de la finca o del planner. Encargos y estado de cada boda sin perseguir hilos de WhatsApp.</p></div>
+<div class="saas-type-card sr sr-d6"><div class="saas-type-ico"><i class="fa-solid fa-location-dot"></i></div><h3>Hecho en Sevilla</h3><p>El estudio está en Sevilla. El producto acompaña parejas y profesionales sin limitar el servicio a un único municipio.</p></div>
+<div class="saas-type-card sr sr-d1"><div class="saas-type-ico"><i class="fa-solid fa-gears"></i></div><h3>Mismo oficio LaraIA</h3><p>Web pública, área privada, pagos y automatización. El mismo criterio que aplicamos a un SaaS o a un asistente.</p></div>
+<div class="saas-type-card sr sr-d2"><div class="saas-type-ico"><i class="fa-solid fa-file-contract"></i></div><h3>Fuente de verdad</h3><p>Precio, colecciones, plazos y contratación se publican en nubiainvitaciones.es. Esta ficha no los duplica.</p></div>
+</div></div></section>
 
-<section class="lsec lsec-light sr">
-  <div class="lsec-inner">
-    <div class="lsec-label">Alcance</div>
-    <h2 class="lsec-title">Qué resuelve, sin copiar la landing</h2>
-    <div class="ficha-grid">
-      <article class="ficha-card">
-        <h2>Para la pareja</h2>
-        <ul>
-          <li>Una invitación con criterio gráfico de papelería, no un enlace improvisado.</li>
-          <li>Un sitio donde se ve quién confirma y cómo se sienta cada invitado.</li>
-          <li>Tiempo de prueba antes de publicar, para no decidir a ciegas.</li>
-        </ul>
-      </article>
-      <article class="ficha-card">
-        <h2>Para el invitado</h2>
-        <ul>
-          <li>Recibe un enlace: hora, lugar, mapa y confirmación en el mismo sitio.</li>
-          <li>Vuelve a abrir la invitación el día de la boda; no depende de un PDF perdido.</li>
-        </ul>
-      </article>
-      <article class="ficha-card">
-        <h2>Para el profesional</h2>
-        <ul>
-          <li>Portal con la marca de la finca o del planner.</li>
-          <li>Encargos y estado de cada boda sin perseguir hilos de WhatsApp.</li>
-        </ul>
-      </article>
-      <article class="ficha-card">
-        <h2>Condiciones</h2>
-        <p>Precio, colecciones, plazos y contratación se publican en nubiainvitaciones.es, que es la fuente de verdad del producto. Esta ficha no los duplica.</p>
-      </article>
-    </div>
-    <div class="ficha-cta-row">
-      <a class="lbtn lbtn-main" href="https://nubiainvitaciones.es">Abrir nubiainvitaciones.es</a>
-      <a class="lbtn lbtn-ghost" href="/desarrollo-saas">Ver desarrollo SaaS</a>
-    </div>
-    <p class="ficha-note">Enlace de catálogo, no un pie de página en todo el sitio. NUBIA no se anuncia como red de enlaces ni como directorio recíproco.</p>
-  </div>
-</section>
+<section class="lsec lsec-dark2 sr" id="como-entra"><div class="lsec-inner"><div class="lsec-label">Catálogo</div><h2 class="lsec-title">Así entra NUBIA<br/><span class="gt">en LaraIA</span></h2><p class="lsec-sub">No es un enlace suelto ni una captura de un panel. Es un producto del estudio, presentado aquí y operado en su dominio.</p>
+<div class="saas-process-flow">
+<div class="saas-process-step sr sr-d1"><div class="saas-process-num">1</div><h3>Lo diseñamos</h3><p>Criterio de atelier y recorrido que se puede operar.</p></div>
+<div class="saas-process-step sr sr-d2"><div class="saas-process-num">2</div><h3>Lo publicamos</h3><p>La pareja y el invitado usan nubiainvitaciones.es.</p></div>
+<div class="saas-process-step sr sr-d3"><div class="saas-process-num">3</div><h3>Lo operamos</h3><p>Pagos, área privada y mantenimiento del producto.</p></div>
+<div class="saas-process-step sr sr-d4"><div class="saas-process-num">4</div><h3>Lo presentamos</h3><p>Esta ficha explica el lugar en el catálogo, sin copiar la landing.</p></div>
+<div class="saas-process-step sr sr-d5"><div class="saas-process-num">5</div><h3>El destino público</h3><p>Quien quiere contratar, abre el producto. No un pie de página sitewide.</p></div>
+</div></div></section>
 
-<section class="lsec lsec-dark2 sr" id="relacionados">
-  <div class="lsec-inner">
-    <div class="lsec-label">También en el catálogo</div>
-    <h2 class="lsec-title">Otros productos <span class="gt">propios</span></h2>
-    <div class="saas-case-grid">
-      <article class="saas-case-card">
-        <div class="saas-case-body">
-          <span class="saas-case-tag">SaaS</span>
-          <h3>CoachPanel</h3>
-          <p>Panel para centros y entrenadores: clientes, sesiones, bonos y portal del alumno.</p>
-          <a href="/CoachPanel/" class="saas-case-link">Ver CoachPanel <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
-      </article>
-      <article class="saas-case-card">
-        <div class="saas-case-body">
-          <span class="saas-case-tag">Plataforma</span>
-          <h3>Asistente LaraIA</h3>
-          <p>Asistente en la web del cliente: atiende, cualifica y avisa fuera de horario.</p>
-          <a href="/asistente-ia-web" class="saas-case-link">Ver asistente <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
-      </article>
-      <article class="saas-case-card">
-        <div class="saas-case-body">
-          <span class="saas-case-tag">Catálogo</span>
-          <h3>Índice LaraIA</h3>
-          <p>Listado de productos propios. NUBIA es una ficha de ese índice, no un enlace suelto.</p>
-          <a href="/catalogo/" class="saas-case-link">Ver catálogo <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
+<section class="lsec lsec-dark sr" id="capacidades"><div class="lsec-inner lsec-centered"><div class="lsec-label">Alcance</div><h2 class="lsec-title">Capacidades que forman<br/><span class="gt">parte del producto</span></h2><p class="lsec-sub">Resumen de catálogo. El detalle de colecciones, plazos y contratación está en nubiainvitaciones.es.</p>
+<div class="cap-grid">
+<div class="cap-card sr sr-d1"><div class="cap-ico"><i class="fa-solid fa-palette"></i></div><h3>Colecciones</h3><p>Criterio gráfico de papelería, no un enlace improvisado.</p></div>
+<div class="cap-card sr sr-d2"><div class="cap-ico"><i class="fa-solid fa-check-double"></i></div><h3>Confirmaciones</h3><p>Quién asiste, en el mismo sitio que la invitación.</p></div>
+<div class="cap-card sr sr-d3"><div class="cap-ico"><i class="fa-solid fa-chair"></i></div><h3>Mesas</h3><p>Cómo se sienta cada invitado, sin hojas sueltas.</p></div>
+<div class="cap-card sr sr-d4"><div class="cap-ico"><i class="fa-brands fa-stripe"></i></div><h3>Pagos</h3><p>Contratación en la web del producto, que es la fuente de verdad.</p></div>
+<div class="cap-card sr sr-d5"><div class="cap-ico"><i class="fa-brands fa-whatsapp"></i></div><h3>WhatsApp</h3><p>Operación del estudio y avisos, no un directorio recíproco.</p></div>
+<div class="cap-card sr sr-d6"><div class="cap-ico"><i class="fa-solid fa-id-card"></i></div><h3>Portal profesional</h3><p>Marca de la finca o del planner, encargos a la vista.</p></div>
+<div class="cap-card sr sr-d1"><div class="cap-ico"><i class="fa-solid fa-globe"></i></div><h3>Web pública</h3><p>El producto vive en su dominio. Esta ficha lo presenta.</p></div>
+</div>
+<div class="saas-geo-links sr">
+<p>¿Buscas el resto del catálogo o cómo lo construimos?</p>
+<div><a href="/catalogo/">Catálogo de productos propios <i class="fa-solid fa-arrow-right"></i></a><a href="/desarrollo-saas">Desarrollo SaaS en LaraIA <i class="fa-solid fa-arrow-right"></i></a></div>
+</div>
+</div></section>
+
+<section class="lsec lsec-dark2 sr" id="relacionados"><div class="lsec-inner"><div class="lsec-label">También en el catálogo</div><h2 class="lsec-title">Otros productos <span class="gt">propios</span></h2><p class="lsec-sub">NUBIA es una ficha de este índice. CoachPanel y el asistente cubren otros oficios del mismo estudio.</p>
+<div class="saas-case-grid">
+<article class="saas-case-card sr sr-d1">
+<div class="saas-case-media saas-case-media--dashboard">
+<img src="/image/coachpanel-dashboard.webp" alt="CoachPanel — dashboard de gestión para entrenadores" class="saas-case-shot saas-case-shot--coachpanel" width="1024" height="650" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/image/coachpanel-dashboard.jpg'"/>
+</div>
+<div class="saas-case-body"><span class="saas-case-tag">SaaS</span><h3>CoachPanel</h3><p>Panel para centros y entrenadores: clientes, sesiones, bonos y portal del alumno.</p><a href="/CoachPanel/" class="saas-case-link">Ver CoachPanel <i class="fa-solid fa-arrow-right"></i></a></div>
+</article>
+<article class="saas-case-card sr sr-d2">
+<div class="saas-case-media saas-case-media--chat">
+<div class="saas-case-chat" aria-hidden="true">
+<div class="saas-case-chat-bar"><span class="saas-case-chat-dot"></span> LaraIA · en línea</div>
+<div class="saas-case-chat-body">
+<div class="saas-case-bubble saas-case-bubble--bot">Hola, soy LaraIA</div>
+<div class="saas-case-bubble saas-case-bubble--bot">¿En qué puedo ayudarte?</div>
+<div class="saas-case-bubble saas-case-bubble--user">Quiero más información</div>
+</div>
+</div>
+</div>
+<div class="saas-case-body"><span class="saas-case-tag">Plataforma</span><h3>Asistente LaraIA</h3><p>Asistente en la web del cliente: atiende, cualifica y avisa fuera de horario.</p><a href="/asistente-ia-web" class="saas-case-link">Ver asistente <i class="fa-solid fa-arrow-right"></i></a></div>
+</article>
+<article class="saas-case-card sr sr-d3">
+<div class="saas-case-media saas-case-media--custom"><img src="/image/soluciones-a-medida.webp" alt="Índice de productos propios LaraIA" class="saas-case-shot saas-case-shot--custom" width="1024" height="641" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/image/soluciones-a-medida.jpg'"/></div>
+<div class="saas-case-body"><span class="saas-case-tag">Catálogo</span><h3>Índice LaraIA</h3><p>Listado de productos propios. NUBIA es una ficha de ese índice, no un enlace suelto.</p><a href="/catalogo/" class="saas-case-link">Ver catálogo <i class="fa-solid fa-arrow-right"></i></a></div>
+</article>
+</div></div></section>
+
+<section id="contacto" class="lsec lsec-dark sr"><div class="lsec-inner lsec-centered">
+<div class="saas-final-cta sr">
+<div class="saas-final-visual">
+<img src="/image/laraia-avatar-saas-pointing.webp" alt="" class="saas-final-avatar" width="380" height="506" loading="lazy" decoding="async" aria-hidden="true"/>
+</div>
+<div class="saas-final-copy">
+<h2>¿Quieres ver NUBIA<br/>o un <span class="gt">producto</span> a medida?</h2>
+<p>El producto de boda está en nubiainvitaciones.es. Si lo que buscas es software propio para tu negocio, cuéntanos el reto.</p>
+<div class="saas-final-badges"><span><i class="fa-solid fa-check"></i> Respuesta rápida</span><span><i class="fa-solid fa-check"></i> Productos propios y a medida</span><span><i class="fa-solid fa-check"></i> Sin compromiso</span></div>
+</div>
+<div class="saas-final-btns">
+<a href="https://nubiainvitaciones.es" class="lbtn lbtn-main">Abrir nubiainvitaciones.es <i class="fa-solid fa-arrow-right"></i></a>
+<a href="https://wa.me/34604911055?text=Hola%20LaraIA%2C%20he%20visto%20NUBIA%20en%20el%20cat%C3%A1logo%20y%20me%20gustar%C3%ADa%20hablar%20contigo." class="lbtn lbtn-ghost" data-wa-placement="service" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Hablemos por WhatsApp</a>
+</div>
+</div>
+<div class="saas-contact-form-block">
+<div class="saas-contact-form-title">Solicitar presupuesto</div>
+<div id="contacto-alert" class="contact-alert" style="display:none;padding:12px;margin-bottom:12px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);font-size:.9rem;"></div>
+<form id="contacto-form" class="lcontact-form" data-form-name="contacto_catalogo_nubia" method="post" action="#" novalidate><div class="lcontact-row"><input id="c_name" name="name" class="lcontact-input" type="text" required autocomplete="name" placeholder="Tu nombre"/><input name="company" id="c_company" class="lcontact-input" type="text" placeholder="Tu empresa"/></div>
+<input id="c_email" name="email" type="email" required class="lcontact-input" placeholder="tu@email.com" autocomplete="email"/>
+<select id="c_reason" name="reason" class="lcontact-input lcontact-select" aria-label="Motivo de contacto"><option value="saas">Desarrollo SaaS / software a medida</option><option value="diagnostico">Diagnóstico / dudas</option><option value="asistente">Quiero mi asistente</option><option value="web">Crear / mejorar web</option><option value="copiloto">Modo Copiloto</option></select>
+<input id="c_phone" name="phone" type="tel" class="lcontact-input" placeholder="Teléfono (opcional)" autocomplete="tel"/>
+<textarea id="c_message" name="message" required class="lcontact-input" rows="4" placeholder="Cuéntanos tu idea o reto: qué necesitas desarrollar, para quién y qué problema resuelve…"></textarea>
+<label class="chk-row"><input id="c_consent" type="checkbox" required/> Acepto que contactéis conmigo para responder a esta solicitud.</label>
+<label for="c_hp" class="visually-hidden">No rellenar</label><input type="text" name="website" id="c_hp" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true"/>
+<button id="contacto-submit" type="submit" class="lcontact-submit">Enviar solicitud →</button><p class="lcontact-legal">Sin compromiso. Propuesta en menos de 24h.</p></form><script src="/js/lara-contact-form.js?v=20261017"></script>
+</div>
+</div></section>
 </main>
 
-<footer class="lara-footer"><div class="lara-footer-inner"><div class="lara-footer-top"><div class="lara-footer-brand"><img src="https://laraia.es/image/LaraIA_logo_64.webp?v=127" srcset="https://laraia.es/image/LaraIA_logo_49.webp?v=127 49w, https://laraia.es/image/LaraIA_logo_64.webp?v=127 64w, https://laraia.es/image/LaraIA_logo_128.webp?v=127 128w" sizes="32px" alt="LaraIA" width="32" height="32"/><div class="lara-footer-brand-sub">Ingeniería de Precisión y Lógica desde Sevilla</div></div>
+<footer class="lara-footer"><div class="lara-footer-inner"><div class="lara-footer-top"><div class="lara-footer-brand"><img src="/image/LaraIA_logo_64.webp?v=127" srcset="/image/LaraIA_logo_49.webp?v=127 49w, /image/LaraIA_logo_64.webp?v=127 64w, /image/LaraIA_logo_128.webp?v=127 128w" sizes="32px" alt="LaraIA" width="32" height="32"/><div class="lara-footer-brand-sub">Ingeniería de Precisión y Lógica desde Sevilla</div></div>
 <nav class="lara-footer-links"><a href="/">Inicio</a><a href="/blog">Blog</a><a href="/#contacto">Contacto</a><a href="/copiloto">Modo Copiloto</a><a href="/terminos">Términos</a><a href="/privacidad">Privacidad</a></nav><div class="lara-footer-social"><a href="https://x.com/lara_ia_agencia" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a><a href="https://www.instagram.com/laraia_solucionessaas/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a><a href="https://www.linkedin.com/company/ia360grados" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LI</a></div></div><div class="lara-footer-bottom"><p class="lara-footer-copy">LaraIA · © <span id="footer-year">2026</span> · <a href="https://laraia.es/">laraia.es</a></p></div></div></footer>
 
-<script src="https://laraia.es/js/lara-redesign-nav.js?v=20261009nav" defer></script>
+<script src="/js/lara-redesign-nav.js?v=20261009nav" defer></script><script>(function(){var m=window.matchMedia&&window.matchMedia('(max-width: 768px)').matches;if(m)return;function loadMotion(){if(document.getElementById('lara-home-motion-loader'))return;var s=document.createElement('script');s.id='lara-home-motion-loader';s.src='/js/lara-home-motion.js';s.defer=true;document.body.appendChild(s);}if(document.readyState==='complete'){setTimeout(loadMotion,1200);}else{window.addEventListener('load',function(){setTimeout(loadMotion,1200);},{once:true});}})();</script>
+  <div id="laraia-chat-root"
+       data-endpoint="https://n8n.laraia.es/webhook/e5616171-e3b5-4c39-81d4-67409f9fa60a/chat"
+       data-draggable="true"
+       data-brand="LaraIA"></div>
+  <script>
+    (function(){
+      var root = document.getElementById('laraia-chat-root');
+      if (!root) return;
+      if (window.matchMedia && window.matchMedia('(max-width: 768px)').matches) {
+        root.setAttribute('data-draggable', 'false');
+      }
+    })();
+  </script>
+  <script>
+    window.LARAIA_SMART_GUIDE_CONFIG = {
+      commandEvent: 'laraia-command',
+      soketi: {
+        enabled: false,
+        key: 'REPLACE_WITH_SOKETI_APP_KEY',
+        wsHost: 'REPLACE_WITH_WS_HOST',
+        wsPort: 6001,
+        wssPort: 443,
+        forceTLS: true,
+        cluster: '',
+        authEndpoint: 'https://laraia.es/broadcasting/auth',
+        authHeaders: {}
+      }
+    };
+  </script>
+  <script>
+    (function () {
+      function loadFirstAvailable(candidates, id) {
+        var i = 0;
+        function next() {
+          if (i >= candidates.length) return;
+          if (id && document.getElementById(id)) return;
+          var s = document.createElement('script');
+          if (id) s.id = id;
+          s.src = candidates[i++];
+          s.defer = true;
+          s.onload = function () {};
+          s.onerror = function () { try { s.remove(); } catch (_) {} next(); };
+          document.body.appendChild(s);
+        }
+        next();
+      }
+      function ensureWidgetCss(){
+        var isMobile = window.matchMedia && window.matchMedia('(max-width: 768px)').matches;
+        if (!isMobile) return;
+        if (document.getElementById('laraia-widget-css-mobile')) return;
+        var l = document.createElement('link');
+        l.id = 'laraia-widget-css-mobile';
+        l.rel = 'stylesheet';
+        l.href = '/widgets/laraia-chat-widget.css?v=118';
+        document.head.appendChild(l);
+      }
+      function bootWidget() {
+        ensureWidgetCss();
+        loadFirstAvailable(['/widgets/laraia-chat-widget.js?v=20261017', '/widgets/laraia-chat-widget.js'], 'laraia-widget-script');
+      }
+      function hideFloating() {
+        var chatRoot = document.getElementById('laraia-chat-root');
+        var wa = document.querySelector('.whatsapp-float');
+        if (chatRoot) {
+          chatRoot.style.visibility = 'hidden';
+          chatRoot.style.opacity = '0';
+          chatRoot.style.pointerEvents = 'none';
+        }
+        if (wa) {
+          wa.style.visibility = 'hidden';
+          wa.style.opacity = '0';
+          wa.style.pointerEvents = 'none';
+        }
+      }
+      function showFloating() {
+        var chatRoot = document.getElementById('laraia-chat-root');
+        var wa = document.querySelector('.whatsapp-float');
+        if (chatRoot) {
+          chatRoot.style.visibility = '';
+          chatRoot.style.opacity = '';
+          chatRoot.style.pointerEvents = '';
+        }
+        if (wa) {
+          wa.style.visibility = '';
+          wa.style.opacity = '';
+          wa.style.pointerEvents = '';
+        }
+      }
+      function runAfterHeroExit(fn) {
+        var hero = document.querySelector('.hero, .blog-hero, .svc-hero, .article-hero, .page-hero, main > section:first-of-type');
+        if (!hero) { fn(); return; }
+        var done = false;
+        var triggerY = 0;
+        var ticking = false;
+        var resizeTimer;
+        function computeTrigger() {
+          triggerY = hero.offsetTop + Math.min(Math.max(hero.offsetHeight * 0.45, 180), 420);
+        }
+        function isPastHero() {
+          var y = window.scrollY || window.pageYOffset || 0;
+          return y > triggerY;
+        }
+        function cleanup() {
+          window.removeEventListener('scroll', onMove);
+          window.removeEventListener('touchmove', onMove);
+          window.removeEventListener('wheel', onMove);
+          window.removeEventListener('resize', onResize);
+        }
+        function finish() {
+          if (done) return;
+          done = true;
+          cleanup();
+          fn();
+        }
+        function onMove() {
+          if (ticking || done) return;
+          ticking = true;
+          requestAnimationFrame(function () {
+            ticking = false;
+            if (isPastHero()) finish();
+          });
+        }
+        function onResize() {
+          clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(function(){
+            computeTrigger();
+            if (isPastHero()) finish();
+          }, 120);
+        }
+        computeTrigger();
+        if (isPastHero()) { finish(); return; }
+        if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function(entries){
+            var e = entries && entries[0];
+            if (!e || e.isIntersecting) return;
+            try { io.disconnect(); } catch (_) {}
+            finish();
+          }, { threshold: 0 });
+          io.observe(hero);
+        }
+        window.addEventListener('scroll', onMove, { passive: true });
+        window.addEventListener('touchmove', onMove, { passive: true });
+        window.addEventListener('wheel', onMove, { passive: true });
+        window.addEventListener('resize', onResize, { passive: true });
+      }
+      hideFloating();
+      function unlockFloatingAndWidget() {
+        showFloating();
+        bootWidget();
+      }
+      if (document.readyState === 'complete') {
+        runAfterHeroExit(unlockFloatingAndWidget);
+      } else {
+        window.addEventListener('load', function () {
+          runAfterHeroExit(unlockFloatingAndWidget);
+        }, { once: true });
+      }
+      window.LaraWidgetPage = { showFloating: showFloating, hideFloating: hideFloating, bootWidget: bootWidget };
+    })();
+  </script>
+<script src="/js/lara-widget-intent.js" defer></script>
+<script>window.track = window.track || function(){};</script>
 <script>
-(function(){var el=document.getElementById('footer-year'); if(el) el.textContent=String(new Date().getFullYear());})();
+    (function(){
+      const el = document.getElementById('footer-year');
+      if(!el) return;
+      el.textContent = String(new Date().getFullYear());
+    })();
 </script>
+<div id="cookie-banner" class="cookie-banner cookie-compact" role="dialog" aria-live="polite" aria-modal="true" aria-label="Preferencias de cookies" hidden>
+  <div class="cookie-inner">
+    <div class="cookie-text">
+      <strong>Tu privacidad</strong>
+      <p>Usamos cookies esenciales para que la web funcione y, si las aceptas, analíticas y de marketing para medir campañas. Puedes aceptar todo, rechazar o elegir.</p>
+      <a href="/privacidad">Más información sobre nuestra política de privacidad</a>
+    </div>
+    <form id="cookie-form" class="cookie-form" aria-label="Ajustes de cookies">
+      <label class="cookie-row">
+        <span>Esenciales</span>
+        <input type="checkbox" checked disabled aria-label="Cookies esenciales" />
+      </label>
+      <label class="cookie-row">
+        <span>Analíticas (Google Analytics)</span>
+        <input id="cookie-analytics" name="analytics" type="checkbox" aria-label="Cookies analíticas" />
+      </label>
+      <label class="cookie-row">
+        <span>Marketing (anuncios)</span>
+        <input id="cookie-marketing" name="marketing" type="checkbox" aria-label="Cookies de marketing" />
+      </label>
+      <div class="cookie-actions">
+        <button type="button" id="cookie-accept" class="btn-primary-lara">Aceptar todo</button>
+        <button type="button" id="cookie-config" class="btn-secondary-lara">Configurar</button>
+        <button type="button" id="cookie-reject" class="btn-secondary-lara">Rechazar</button>
+        <button type="submit" class="btn-secondary-lara">Guardar</button>
+      </div>
+    </form>
+  </div>
+</div>
+  <script>
+    (function(){
+      function navegar(href){
+        try { href = String(href || '/'); } catch(_) { href = '/'; }
+        if (href === '/' || href === '') href = '/';
+        if (href.startsWith('#')) {
+          var el = document.querySelector(href);
+          if (el) { el.scrollIntoView({behavior:'smooth', block:'start'}); return; }
+        }
+        window.location.assign(href);
+      }
+      window.addEventListener('message', function(ev){
+        if (!ev || !ev.data || ev.data.type !== 'laraia:navigate') return;
+        navegar(ev.data.href);
+      });
+      document.addEventListener('laraia:navigate', function(e){
+        navegar(e.detail && e.detail.href);
+      });
+    })();
+  </script>
+  <script>
+    (function(){
+      const KEY = 'laraia:proactive10s:v2';
+      function fire(){
+        try{
+          if (window.laraiaChat && typeof window.laraiaChat.openPanel === 'function') {
+            window.laraiaChat.openPanel();
+          }
+        }catch(_){}
+      }
+      function run(){
+        try{
+          const already = (sessionStorage.getItem(KEY) || '') === '1';
+          if(already) return;
+          sessionStorage.setItem(KEY, '1');
+          setTimeout(fire, 10000);
+        }catch{
+          setTimeout(fire, 10000);
+        }
+      }
+      if(document.readyState==='complete' || document.readyState==='interactive'){ run(); }
+      else{ document.addEventListener('DOMContentLoaded', run); }
+    })();
+  </script>
+  <script src="/js/lara-whatsapp-config.js?v=20261009" defer></script>
+  <a href="https://wa.me/34604911055"
+     class="whatsapp-float" data-wa-placement="float"
+     data-wa-text="Hola LaraIA, he visto NUBIA en el catálogo y me gustaría información."
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Contactar por WhatsApp">
+     <svg width="30" height="30" viewBox="0 0 24 24" fill="white"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.483 8.412-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.308 1.656zm6.757-4.791c1.512.897 3.035 1.347 4.542 1.348 5.109 0 9.27-4.161 9.272-9.27 0-2.477-.964-4.805-2.714-6.555s-4.078-2.712-6.554-2.712c-5.11 0-9.27 4.161-9.272 9.27 0 1.634.424 3.226 1.227 4.636l-.993 3.62 3.712-.973zm9.952-6.044c-.303-.151-1.791-.882-2.069-.982-.278-.101-.48-.151-.682.151-.202.302-.782.982-.959 1.184-.177.201-.354.226-.657.076-.303-.151-1.28-.472-2.438-1.505-.901-.803-1.508-1.795-1.685-2.096-.177-.302-.019-.465.132-.615.136-.135.303-.352.454-.528.151-.177.202-.302.303-.503.101-.201.05-.378-.025-.529-.075-.151-.682-1.643-.935-2.251-.246-.593-.496-.513-.682-.523l-.581-.01c-.202 0-.53.076-.807.378-.278.303-1.061 1.037-1.061 2.531s1.087 2.943 1.238 3.145c.151.201 2.139 3.268 5.182 4.582.723.313 1.288.5 1.728.641.726.23 1.387.198 1.91.12.583-.087 1.791-.73 2.044-1.435.252-.704.252-1.308.177-1.434-.076-.126-.278-.201-.581-.352z"/></svg>
+  </a>
 </body>
 </html>
